@@ -122,9 +122,9 @@ At **Explicate DevOps**, I create content about:
 ![](https://streak-stats.demolab.com/?user=singhritesh85&theme=default&hide_border=false)<br/>
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=singhritesh85&theme=tokyo-night&hide_border=true&area=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=singhritesh85&theme=tokyo-night&hide_border=true&area=true"
     width="100%"
-    alt="GitHub Contribution Graph"
+    alt="GitHub Activity Graph"
   />
 </p>
 

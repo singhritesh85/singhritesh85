@@ -121,7 +121,11 @@ At **Explicate DevOps**, I create content about:
 ![](https://github-readme-stats.shion.dev/api?username=singhritesh85&theme=default&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=singhritesh85&theme=default&hide_border=false)<br/>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=singhritesh85&theme=tokyo-night&hide_border=true&area=true&bg_color=ffffff&color=24292e&line=0366d6&point=24292e" width="100%" alt="GitHub contribution graph" />
+  <img
+    src="https://raw.githubusercontent.com/singhritesh85/singhritesh85/output/activity-graph.svg"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 ---

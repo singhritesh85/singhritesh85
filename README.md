@@ -6,7 +6,7 @@
 
 ## 👋 Meet Ritesh Kumar Singh  
 
-<img width="517" height="576" alt="image" src="https://github.com/user-attachments/assets/59bceaea-f4c2-4eb8-9b21-3e8716a548f9" />
+<img width="517" height="580" alt="image" src="https://github.com/user-attachments/assets/871c2c3c-7b5d-4e48-b509-310870c6bf9c" />
 
 </div>
 

@@ -48,6 +48,21 @@ My core mission is **to help IT Organizations implement DevOps in their projects
 
 ---
 
+## 🏅 Certifications
+
+The author holds the following certifications:
+
+- **EX200:** Red Hat Certified System Administrator (RHCSA)
+- **EX294:** Red Hat Certified Engineer (RHCE)
+- **EX210:** Red Hat Certified System Administrator in Red Hat OpenStack
+- **EX407:** Red Hat Certified Specialist in Ansible Automation
+- **AWS:** AWS Certified Solutions Architect – Associate
+- **AZ-300:** Microsoft Azure Architect Technologies
+- **CKA:** Certified Kubernetes Administrator
+- **CKS:** Certified Kubernetes Security Specialist
+
+---
+
 ## 🛠️ Technologies & Tools
 
 ### Cloud, DevOps and Infrastructure
